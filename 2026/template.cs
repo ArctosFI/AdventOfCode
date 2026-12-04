@@ -5,5 +5,3 @@ while((line = sr.ReadLine()) != null)
 {
     
 }
-
-sr.Close();
